@@ -1,0 +1,46 @@
+body {
+    background: #222;
+    text-align: center;
+    margin-top: 80px;
+    font-family: Arial;
+    color: white;
+}
+
+.bulb-container {
+    display: inline-block;
+}
+
+/* Glass top */
+.bulb-glass {
+    width: 120px;
+    height: 150px;
+    background-color: gray;
+    border-radius: 60% 60% 40% 40%;
+    margin: auto;
+    transition: 2s;
+}
+
+/* Bulb base */
+.bulb-base {
+    width: 60px;
+    height: 50px;
+    background-color: rgba(187, 153, 153, 0.466);
+    margin: auto;
+    border-radius: 10px;
+}
+
+/* ON state */
+.on {
+    background-color: yellow;
+    box-shadow: 0 0 30px yellow,
+                0 0 60px orange,
+                0 0 90px yellow;
+}
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 20px;
+    border: none;
+}
